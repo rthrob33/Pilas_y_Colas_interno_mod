@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ediso\\Downloads\\Uspg Progra\\Ejercicios y Tareas\\Pilas y Colas\\Sistema_de_Deshacer_Cambios_en_un_Editor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA723D6-241F-4E79-A5E0-816DB33AE4B1}|Sistema_de_Deshacer_Cambios_en_un_Editor\\Navegaci\u00F3n_Interna_con_Retroceso.csproj|c:\\users\\ediso\\downloads\\uspg progra\\ejercicios y tareas\\pilas y colas\\sistema_de_deshacer_cambios_en_un_editor\\sistema_de_deshacer_cambios_en_un_editor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA723D6-241F-4E79-A5E0-816DB33AE4B1}|Sistema_de_Deshacer_Cambios_en_un_Editor\\Navegaci\u00F3n_Interna_con_Retroceso.csproj|solutionrelative:sistema_de_deshacer_cambios_en_un_editor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA723D6-241F-4E79-A5E0-816DB33AE4B1}|Sistema_de_Deshacer_Cambios_en_un_Editor\\Navegaci\u00F3n_Interna_con_Retroceso.csproj|c:\\users\\ediso\\downloads\\uspg progra\\ejercicios y tareas\\pilas y colas\\sistema_de_deshacer_cambios_en_un_editor\\sistema_de_deshacer_cambios_en_un_editor\\actionnode\\linkedstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA723D6-241F-4E79-A5E0-816DB33AE4B1}|Sistema_de_Deshacer_Cambios_en_un_Editor\\Navegaci\u00F3n_Interna_con_Retroceso.csproj|solutionrelative:sistema_de_deshacer_cambios_en_un_editor\\actionnode\\linkedstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA723D6-241F-4E79-A5E0-816DB33AE4B1}|Sistema_de_Deshacer_Cambios_en_un_Editor\\Navegaci\u00F3n_Interna_con_Retroceso.csproj|c:\\users\\ediso\\downloads\\uspg progra\\ejercicios y tareas\\pilas y colas\\sistema_de_deshacer_cambios_en_un_editor\\sistema_de_deshacer_cambios_en_un_editor\\actionnode\\seccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA723D6-241F-4E79-A5E0-816DB33AE4B1}|Sistema_de_Deshacer_Cambios_en_un_Editor\\Navegaci\u00F3n_Interna_con_Retroceso.csproj|solutionrelative:sistema_de_deshacer_cambios_en_un_editor\\actionnode\\seccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CA723D6-241F-4E79-A5E0-816DB33AE4B1}|Sistema_de_Deshacer_Cambios_en_un_Editor\\Navegaci\u00F3n_Interna_con_Retroceso.csproj|c:\\users\\ediso\\downloads\\uspg progra\\ejercicios y tareas\\pilas y colas\\sistema_de_deshacer_cambios_en_un_editor\\sistema_de_deshacer_cambios_en_un_editor\\actionnode\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CA723D6-241F-4E79-A5E0-816DB33AE4B1}|Sistema_de_Deshacer_Cambios_en_un_Editor\\Navegaci\u00F3n_Interna_con_Retroceso.csproj|solutionrelative:sistema_de_deshacer_cambios_en_un_editor\\actionnode\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LinkedStack.cs",
+              "DocumentMoniker": "C:\\Users\\Ediso\\Downloads\\Uspg Progra\\Ejercicios y Tareas\\Pilas y Colas\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\LinkedStack.cs",
+              "RelativeDocumentMoniker": "Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\LinkedStack.cs",
+              "ToolTip": "C:\\Users\\Ediso\\Downloads\\Uspg Progra\\Ejercicios y Tareas\\Pilas y Colas\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\LinkedStack.cs",
+              "RelativeToolTip": "Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\LinkedStack.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwDcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T22:35:02.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Seccion.cs",
+              "DocumentMoniker": "C:\\Users\\Ediso\\Downloads\\Uspg Progra\\Ejercicios y Tareas\\Pilas y Colas\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\Seccion.cs",
+              "RelativeDocumentMoniker": "Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\Seccion.cs",
+              "ToolTip": "C:\\Users\\Ediso\\Downloads\\Uspg Progra\\Ejercicios y Tareas\\Pilas y Colas\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\Seccion.cs",
+              "RelativeToolTip": "Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\Seccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:58:58.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Node.cs",
+              "DocumentMoniker": "C:\\Users\\Ediso\\Downloads\\Uspg Progra\\Ejercicios y Tareas\\Pilas y Colas\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\Node.cs",
+              "RelativeDocumentMoniker": "Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\Node.cs",
+              "ToolTip": "C:\\Users\\Ediso\\Downloads\\Uspg Progra\\Ejercicios y Tareas\\Pilas y Colas\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\Node.cs",
+              "RelativeToolTip": "Sistema_de_Deshacer_Cambios_en_un_Editor\\ActionNode\\Node.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:52:36.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ediso\\Downloads\\Uspg Progra\\Ejercicios y Tareas\\Pilas y Colas\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Program.cs",
+              "RelativeDocumentMoniker": "Sistema_de_Deshacer_Cambios_en_un_Editor\\Program.cs",
+              "ToolTip": "C:\\Users\\Ediso\\Downloads\\Uspg Progra\\Ejercicios y Tareas\\Pilas y Colas\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Sistema_de_Deshacer_Cambios_en_un_Editor\\Program.cs",
+              "RelativeToolTip": "Sistema_de_Deshacer_Cambios_en_un_Editor\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:43:41.534Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
